@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="강민우">
+    <meta name="description" content="디자인, 영상 제작 전문입니다.">
+    <meta name="keywords" content="html,css,js,bootstrap,video">
+
+    <meta http-equiv="X-UA-Comptible" content="ie=edge">
+    <!-- <meta http-equiv="refresh" content="3"> -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="Date" content="2026-05-13T09:21:43+09:00">
+
+    <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
+    <link href="./images/aple-touch-favicon.ico" rel="apple-touch-icon">
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/app.css">
+
+
+    <title>강민우의 포트폴리오</title>
+</head>
+<body>
+    <header id="header" class="header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a href="./index.html" class="navbar-brand arizonia-regular">Mino</a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div id="navbarNav" class="collapse navbar-collapse">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                        
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                                Portfolio
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="./index.html#card-section">Design</a></li>
+                                <li><a class="dropdown-item" href="#">Video</a></li>
+                                <li><a class="dropdown-item" href="#">Figma</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Web & Ai</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+                    </ul>
+
+                    <form class="d-flex">
+                        <input type="search"  placeholder="검색어 입력" class="form-control" me-2> 
+                        <button type="submit" class="btn btn-outline-success">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="main">
+        <!-- hero section start -->
+        <section id="hero" class="hero">
+            <div class="container mt-5" >
+                <div class="row">
+                    <div class="col-md-7 order-1 order-lg-0">
+                        <img src="./images/1.jpg" class="img-fluid">
+                    </div>
+                    <div class="col-md-5 mt-3 order-0 order-lg-1">
+                        <h1 class="arizonia-logo-kim arizonia-regular text-center">Hello Busan</h1>
+                        <p class="mt-5 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, voluptates. Earum saepe officia quisquam unde distinctio aut libero assumenda quia dolor labore, temporibus voluptatum impedit ipsa esse, nostrum, possimus rem?</p>
+                    </div>
+                </div>
+
+                <div class="row my-5">
+                    <div class="col">
+                        <div class="card bg-secondary text-white py-3">
+                            <div class="card-body">
+                                <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, voluptates. Earum saepe officia quisquam unde distinctio aut libero assumenda quia dolor labore, temporibus voluptatum impedit ipsa esse, nostrum, possimus rem?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- hero section end -->
+
+        <!-- career section start -->
+        <section id="career" class="career">
+            <div class="container">
+                <h2 class="text-center">My Career Timeline</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-item-content">
+                            <h3>2021</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-item-content">
+                            <h3>2022</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-item-content">
+                            <h3>2023</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-item-content">
+                            <h3>2024</h3>
+                            <p>Lorem ipsum dolor sit amet.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- career section end -->
+        
+        <!-- skill section start-->
+        <section id="skill" class="skill">
+            <div class="container mt-5">
+                <h2 class="text-center mb-3">나의 스킬</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nam temporibus fuga, ab dolorem voluptate nesciunt architecto odio labore maiores ex culpa suscipit soluta autem quia sint atque harum illum? Debitis.</p>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="d-flex justify-content-between">
+                            <span>HTML</span>
+                            <span>96%</span>
+                        </div>
+                        <div class="progress" style="height: 20px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 96%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex justify-content-between">
+                            <span>PS</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress" style="height: 20px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" style="width: 90%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex justify-content-between">
+                            <span>PR</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress" style="height: 20px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-dark" style="width: 80%;">
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex justify-content-between">
+                            <span>AE</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress" style="height: 20px;">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 70%;">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+        </section>
+        <!-- skill section end-->
+        <!-- card-section section start-->
+        <section id="card-section" class="card-section">
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <a href="./card1.html"><img src="./images/1.jpg" alt="" class="card-img-top"></a>
+                                <h5 class="card-title">Card Title 1</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet fuga sit architecto tempore eligendi obcaecati dolor nulla laboriosam, inventore quas optio ipsam culpa voluptatibus, cupiditate odit dolore, voluptatem atque magni.</p>
+                                <div class="d-md-flex justify-content-md-center">                
+                                    <a href="./card1.html" class="btn btn-success">자세히 보기</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <a href="./card2.html"><img src="./images/2.jpg" alt="" class="card-img-top"></a>
+                                <h5 class="card-title">Card Title 2</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet fuga sit architecto tempore eligendi obcaecati dolor nulla laboriosam, inventore quas optio ipsam culpa voluptatibus, cupiditate odit dolore, voluptatem atque magni.</p>
+                                <div class="d-md-flex justify-content-md-center">                
+                                    <a href="./card2.html" class="btn btn-success">자세히 보기</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <a href="./card3.html"><img src="./images/3.jpg" alt="" class="card-img-top"></a>
+                                <h5 class="card-title">Card Title 3</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet fuga sit architecto tempore eligendi obcaecati dolor nulla laboriosam, inventore quas optio ipsam culpa voluptatibus, cupiditate odit dolore, voluptatem atque magni.</p>
+                                <div class="d-md-flex justify-content-md-center">                
+                                    <a href="./card3.html" class="btn btn-success">자세히 보기</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-sm-12">
+                        <div class="card">
+                            <div class="card-body">
+                                <a href="./card4.html"><img src="./images/4.jpg" alt="" class="card-img-top"></a>
+                                <h5 class="card-title">Card Title 4</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet fuga sit architecto tempore eligendi obcaecati dolor nulla laboriosam, inventore quas optio ipsam culpa voluptatibus, cupiditate odit dolore, voluptatem atque magni.</p>
+                                <div class="d-md-flex justify-content-md-center">                
+                                    <a href="./card4.html" class="btn btn-success">자세히 보기</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- card-section section end-->
+        <!-- portfolio section start-->
+        <section id="portfolio" class="portfolio">
+            <div class="container mt-5">
+                <h2 class="text-center mb-5">Design & Video portfolio</h2>
+
+                <!-- 검색 부분 -->
+                <input type="text" id="searchInput" class="form-control"
+                placeholder="검색어를 입력하세요">
+
+                <!-- 분류 버튼 -->
+                <div class="text-center mt-5">
+                    <button type="button" class="btn btn-primary filter-btn" 
+                    data-filter="all">전체</button>
+                    <button type="button" class="btn btn-primary filter-btn" 
+                    data-filter="design">디자인</button>
+                    <button type="button" class="btn btn-primary filter-btn" 
+                    data-filter="video">영 상</button>
+                    <button type="button" class="btn btn-primary filter-btn" 
+                    data-filter="figma">피그마</button>
+                    
+
+                </div>
+
+                <!-- 포토폴리오 아이템 --> 
+                <div class="row mt-5" id="portfolio-items">
+
+                        <div class="col-lg-4  col-md-6  col-sm-12 portfolio-item" 
+                        data-category="design" data-aos="fade-up">
+                            <img src="./images/1.jpg" alt="" class="img-fluid" 
+                            data-bs-toggle="modal" data-bs-target="#designModal-1">
+                            <h4 class="text-center my-3">디자인 프로젝트 1</h4>
+                        </div>
+
+
+                        <div class="col-lg-4  col-md-6  col-sm-12 portfolio-item" 
+                        data-category="design" data-aos="fade-up">
+                            <img src="./images/2.jpg" alt="" class="img-fluid" 
+                            data-bs-toggle="modal" data-bs-target="#designModal-2">
+                            <h4 class="text-center my-3">디자인 프로젝트 2</h4>
+                        </div>
+
+
+                        <div class="col-lg-4  col-md-6  col-sm-12 portfolio-item" 
+                        data-category="video" data-aos="fade-up">
+                            <img src="./images/3.jpg" alt="" class="img-fluid" 
+                            data-bs-toggle="modal" data-bs-target="#videoModal-1">
+                            <h4 class="text-center my-3">영상 프로젝트 1</h4>
+                        </div>
+
+
+                        <div class="col-lg-4  col-md-6  col-sm-12 portfolio-item" 
+                        data-category="video" data-aos="fade-up">
+                            <img src="./images/4.jpg" alt="" class="img-fluid" 
+                            data-bs-toggle="modal" data-bs-target="#videoModal-2">
+                            <h4 class="text-center my-3">영상 프로젝트 2</h4>
+                        </div>
+
+
+                        <div class="col-lg-4  col-md-6  col-sm-12 portfolio-item" 
+                        data-category="figma" data-aos="fade-up">
+                            <img src="./images/1.jpg" alt="" class="img-fluid" 
+                            data-bs-toggle="modal" data-bs-target="#figmaModal-1">
+                            <h4 class="text-center my-3">피그마 프로젝트 1</h4>
+                        </div>
+
+
+                        <div class="col-lg-4  col-md-6  col-sm-12 portfolio-item" 
+                        data-category="figma" data-aos="fade-up">
+                            <img src="./images/2.jpg" alt="" class="img-fluid" 
+                            data-bs-toggle="modal" data-bs-target="#figmaModal-2">
+                            <h4 class="text-center my-3">피그마 프로젝트 2</h4>
+                        </div>
+
+
+                         
+                </div>
+
+            </div>
+
+        </section>
+        <!-- portfolio section end-->
+        
+
+
+    </main>
+    <!-- modal-section section start-->
+    <section id="modal-section">
+        <div class="container">
+            
+            
+            <div class="modal fade" id="designModal-1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                           <h5 class="modal-title">
+                            디자인 프로젝트1
+                           </h5>
+                           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <img src="./images/1.jpg" class="img-fluid" alt="">
+                            <p>디자인 프로젝트 1에 대한 설명을....</p>
+                            hahaha
+
+                        </div>
+
+
+                        
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            
+            <div class="modal fade" id="designModal-2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                           <h5 class="modal-title">
+                            디자인 프로젝트2
+                           </h5>
+                           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <img src="./images/2.jpg" class="img-fluid" alt="">
+                            <p>디자인 프로젝트 2에 대한 설명을....</p>
+                            hahaha
+
+                        </div>
+
+
+                        
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="modal fade" id="videoModal-1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                           <h5 class="modal-title">
+                            영상 프로젝트1
+                           </h5>
+                           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <div class="ratio ratio-16x9">
+                                <video controls autoplay muted loop>
+                                    <source src="./images/mov_bbb.mp4" type="video/mp4">
+                                    <source src="./images/mov_bbb.ogg" type="video/ogg">
+                                    
+                                </video>
+                            </div>
+                            <p>영상 프로젝트 1에 대한 설명을....</p>
+                            hahaha
+
+                        </div>
+
+
+                        
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="modal fade" id="videoModal-2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                           <h5 class="modal-title">
+                            영상 프로젝트2
+                           </h5>
+                           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/WYnsJNXzliU? 
+                                controls=1&autoplay=1&mute=1"></iframe>
+                            </div>
+                            
+                            <p>영상 프로젝트 2에 대한 설명을....</p>
+                          
+
+                        </div>
+
+
+                        
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+             <div class="modal fade" id="figmaModal-1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                           <h5 class="modal-title">
+                            피그마 프로젝트1
+                           </h5>
+                           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <img src="./images/1.jpg" class="img-fluid" alt="">
+                            <p>피그마 프로젝트 1에 대한 설명을....</p>
+                            hahaha
+
+                        </div>
+
+
+                        
+
+                    </div>
+
+                </div>
+            </div>
+
+
+
+            <div class="modal fade" id="figmaModal-2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                           <h5 class="modal-title">
+                            피그마 프로젝트2
+                           </h5>
+                           <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
+                        </div>
+                        <div class="modal-body">
+                            <img src="./images/2.jpg" class="img-fluid" alt="">
+                            <p>피그마 프로젝트 2에 대한 설명을....</p>
+                            hahaha
+
+                        </div>
+
+
+                        
+
+                    </div>
+
+                </div>
+            </div>
+
+ 
+
+
+        </div>
+    </section>
+    <!-- modal-section section end-->
+
+
+    <footer id="footer" class="footer mg-auto py-3 bg-dark">
+        <div class="container text-center">
+            <a href="" style="text-decoration: none;" ><span class="text-secondary">Copyright by 2026 강민우</span></a>
+        </div>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
